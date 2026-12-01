@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0410-split-array-largest-sum) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0409-longest-palindrome) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0455-assign-cookies) |
 ## Binary Search
 |  |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0992-subarrays-with-k-different-integers) |
@@ -383,4 +387,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Prathmesh-30/Dsa_practice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
