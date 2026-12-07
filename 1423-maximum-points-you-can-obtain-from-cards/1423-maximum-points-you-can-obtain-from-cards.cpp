@@ -1,45 +1,32 @@
 class Solution {
 public:
     int maxScore(vector<int>& cardPoints, int k) {
-        int lsum=0,rsum=0,maxsum=0;
-        for(int i=0;i<k;i++){
-            lsum=lsum+cardPoints[i];
-            maxsum=lsum;
+
+        int n = cardPoints.size();
+        int lsum = 0, rsum = 0;
+        int maxsum = 0;
+
+        // Initially take all k cards from left
+        for(int i = 0; i < k; i++) {
+            lsum += cardPoints[i];
         }
-        int rightindex=cardPoints.size()-1;
-        for(int i=k-1;i>=0;i--){
-            lsum=lsum-cardPoints[i];
-            rsum=rsum+cardPoints[rightindex];
-            rightindex=rightindex-1;
-   
 
+        maxsum = lsum;
 
- 
+        int rindex = n - 1;
 
+        // Replace left cards with right cards
+        for(int i = k - 1; i >= 0; i--) {
 
+            lsum -= cardPoints[i];
 
-        
- 
+            rsum += cardPoints[rindex];
 
- 
+            rindex--;
 
-
-    maxsum= max(maxsum,lsum+rsum);
-
+            maxsum = max(maxsum, lsum + rsum);
         }
-               
 
-        
-        
         return maxsum;
-        
     }
-   
 };
-
-        
-
-
-        
-    
-   
