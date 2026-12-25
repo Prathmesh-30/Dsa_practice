@@ -1,22 +1,28 @@
+
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        int n= s.size();
-        int l=0;
-        int maxlen=0;
-        int maxfreq=0;
-        unordered_map<char,int>mp;
-        for( int r=0;r<n;r++){
-            mp[s[r]]++;
-            maxfreq=max(maxfreq,mp[s[r]]);
-        
-        while((r-l+1)-maxfreq>k){
-            mp[s[l]]--;
-            l++;
+        int l = 0, r = 0;
+        int maxlen = 0, maxf = 0;
 
+        int hash[26] = {0};
+
+        while (r < s.size()) {
+
+            hash[s[r] - 'A']++;
+
+            maxf = max(maxf, hash[s[r] - 'A']);
+
+            while ((r - l + 1) - maxf > k) {
+                hash[s[l] - 'A']--;
+                l++;
+            }
+
+            maxlen = max(maxlen, r - l + 1);
+
+            r++;
         }
-        maxlen=max(maxlen,r-l+1);
-        }
+
         return maxlen;
     }
 };
